@@ -5,7 +5,12 @@ plugins {
 
 android {
     namespace = "io.github.lucasbeluccibellini.nexora.launcher"
-    compileSdk = 37
+    // O Compose 1.13 exige compilar com a API 37.1 ou mais nova.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "io.github.lucasbeluccibellini.nexora.launcher"
