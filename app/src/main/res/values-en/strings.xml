@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXORA</string>
+    <string name="all_apps">All apps</string>
+    <string name="search_apps">Search apps</string>
+    <string name="no_results">No apps found</string>
+    <string name="loading_apps">Loading apps</string>
+    <string name="favorites_hint">Touch and hold an app to pin it here</string>
+    <string name="app_options">App options</string>
+    <string name="pin">Pin to home screen</string>
+    <string name="unpin">Remove from home screen</string>
+    <string name="app_info">App info</string>
+    <string name="favorites_full">The home screen already has %1$d apps. Remove one to pin another.</string>
+    <string name="open_failed">This app could not be opened</string>
+    <string name="set_default">Use NEXORA as the home screen</string>
+</resources>

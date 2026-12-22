@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXORA</string>
+    <string name="all_apps">Todos os apps</string>
+    <string name="search_apps">Buscar apps</string>
+    <string name="no_results">Nenhum app encontrado</string>
+    <string name="loading_apps">Carregando apps</string>
+    <string name="favorites_hint">Toque e segure um app para fixá-lo aqui</string>
+    <string name="app_options">Opções do app</string>
+    <string name="pin">Fixar na tela inicial</string>
+    <string name="unpin">Remover da tela inicial</string>
+    <string name="app_info">Informações do app</string>
+    <string name="favorites_full">A tela inicial já tem %1$d apps. Remova um para fixar outro.</string>
+    <string name="open_failed">Não foi possível abrir este app</string>
+    <string name="set_default">Usar o NEXORA como tela inicial</string>
+</resources>
